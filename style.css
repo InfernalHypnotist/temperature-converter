@@ -1,58 +1,86 @@
 * {
-    
     box-sizing: border-box;
-    justify-content: center;
-    align-content: center;
-    text-align: center;
-    margin: 0;
     font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
     height: 100vh;
-    background-color: rgb(169, 199, 236);
-    
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #a9c7ec, #d6e2f3);
 }
+
 main {
-    background-color: rgb(83, 83, 80);
-    color: rgb(169, 199, 236);
-    padding: 1em;
-    border-radius: 0.5rem;
-    width: 50vw;
-    margin: auto;
+    background-color: #535350;
+    color: #a9c7ec;
+    padding: 2em;
+    border-radius: 0.75rem;
+    width: 90%;
     max-width: 350px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
 }
 
 h1 {
-    padding: 1rem;
-    font-size: 14px;
+    font-size: 1.4rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
 }
 
 form {
-    display: inline-block;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
 }
 
-input, label, button, p {
-    margin: 0.5em auto;
-    font-size: 10px;
+.form-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+input[type="number"] {
+    padding: 0.5em;
+    width: 100%;
+    border: 1px solid #a9c7ec;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #fafafa;
+}
+
+input[type="radio"] {
+    accent-color: #a9c7ec;
 }
 
 button {
     cursor: pointer;
-    border-radius: 5px;
+    background-color: #a9c7ec;
+    color: #535350;
+    font-weight: bold;
     border: none;
+    border-radius: 5px;
+    padding: 0.5em 1em;
+    transition: 0.2s;
 }
 
 button:hover {
-    background-color: rgb(169, 199, 236);
+    background-color: #8cb0dc;
 }
 
-@media screen and (min-width: 400px){
-    h1 {font-size: 16px;}
-    input, label, button, p {font-size: 12px;}
+button:active {
+    background-color: rgba(140, 176, 220, 0.8);
 }
 
-@media screen and (min-width: 500px){
-    h1 {font-size: 18px;}
-    input, label, button, p {font-size: 14px;}
+
+#result {
+    text-align: center;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+@media screen and (min-width: 500px) {
+    h1 { font-size: 1.6rem; }
+    input, label, button, p { font-size: 0.95rem; }
 }
